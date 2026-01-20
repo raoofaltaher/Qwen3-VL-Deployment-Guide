@@ -1,7 +1,6 @@
 ##### Document prepared by:
 > - **Name**: Raoof Altaher
-> - **Email**: raltaher@datanextstep.com
-> - **Role**: AI software developer, Data Next Step
+> - **Role**: AI software developer
 > - **Date**: 3 Jan 2026
   
 # Qwen3-VL 2B-BF16 Deployment Guide
